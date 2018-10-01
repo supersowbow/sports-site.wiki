@@ -1,3 +1,3 @@
 **Welcome to the sports-site wiki!**
 
-Checkout what I have so far: [post url to site]
+Check out what I have so far: https://supersowbow.github.io/sports-site/
